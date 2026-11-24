@@ -1,2 +1,3 @@
 # FTC_Code_RoadRunner
-Code with RoadRunner
+Sample code with RoadRunner library for FTC BioBuzz
+
